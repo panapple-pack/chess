@@ -1,0 +1,11 @@
+Model Information:
+* title:	Chess Set Rook HP
+* source:	https://sketchfab.com/3d-models/chess-set-rook-hp-10113f1efa744577b1aac5e9547a71e3
+* author:	pawlle (https://sketchfab.com/pawlle)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Chess Set Rook HP" (https://sketchfab.com/3d-models/chess-set-rook-hp-10113f1efa744577b1aac5e9547a71e3) by pawlle (https://sketchfab.com/pawlle) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

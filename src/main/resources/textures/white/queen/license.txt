@@ -1,0 +1,11 @@
+Model Information:
+* title:	Chess Set Queen HP
+* source:	https://sketchfab.com/3d-models/chess-set-queen-hp-8a2c226ec2cd4c74b17e448f82492a10
+* author:	pawlle (https://sketchfab.com/pawlle)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Chess Set Queen HP" (https://sketchfab.com/3d-models/chess-set-queen-hp-8a2c226ec2cd4c74b17e448f82492a10) by pawlle (https://sketchfab.com/pawlle) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

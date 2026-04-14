@@ -1,0 +1,11 @@
+Model Information:
+* title:	Chess Set Pawn HP
+* source:	https://sketchfab.com/3d-models/chess-set-pawn-hp-5c64e92bf90647a4bf9149c836b47667
+* author:	pawlle (https://sketchfab.com/pawlle)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Chess Set Pawn HP" (https://sketchfab.com/3d-models/chess-set-pawn-hp-5c64e92bf90647a4bf9149c836b47667) by pawlle (https://sketchfab.com/pawlle) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

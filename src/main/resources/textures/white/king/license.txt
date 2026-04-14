@@ -1,0 +1,11 @@
+Model Information:
+* title:	Chess Set King HP
+* source:	https://sketchfab.com/3d-models/chess-set-king-hp-576dd2b3187846b89e99f3e02eaf457b
+* author:	pawlle (https://sketchfab.com/pawlle)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Chess Set King HP" (https://sketchfab.com/3d-models/chess-set-king-hp-576dd2b3187846b89e99f3e02eaf457b) by pawlle (https://sketchfab.com/pawlle) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
